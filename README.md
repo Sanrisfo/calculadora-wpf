@@ -29,3 +29,5 @@ https://github.com/Sanrisfo/calculadora-wpf.git
 2. Abre el archivo de solución (.sln) con Visual Studio.
 
 3.Presiona F5 o haz clic en Iniciar para compilar y ejecutar la aplicación.
+
+<img width="381" height="542" alt="image" src="https://github.com/user-attachments/assets/d3d1205f-4698-459a-b3aa-d7893bf2d90f" />
